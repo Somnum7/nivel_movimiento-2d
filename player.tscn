@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://ddbsx0a06syvk"]
+
+[ext_resource type="Texture2D" uid="uid://dikylwfwfywwp" path="res://icon.svg" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://bagwodhi8i41c" path="res://movimiento_celeste.gd" id="1_onrkg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hqtel"]
+size = Vector2(848, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_onrkg"]
+size = Vector2(282, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i3pqv"]
+size = Vector2(124, 124)
+
+[node name="Node2D" type="Node2D" unique_id=1021871152]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2493039]
+position = Vector2(-216, 26)
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D" unique_id=1787905760]
+offset_left = -136.0
+offset_top = -20.0
+offset_right = 714.0
+offset_bottom = 20.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=666518132]
+position = Vector2(290, 0)
+shape = SubResource("RectangleShape2D_hqtel")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1351278282]
+position = Vector2(272, -145)
+rotation = -1.5707964
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="ColorRect" parent="StaticBody2D2" unique_id=1321267915]
+offset_left = -136.0
+offset_top = -20.0
+offset_right = 146.92316
+offset_bottom = 20.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1943494494]
+position = Vector2(6, -1.3113383e-07)
+shape = SubResource("RectangleShape2D_onrkg")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1633154419]
+position = Vector2(55, -35)
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_onrkg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=2099070205]
+shape = SubResource("RectangleShape2D_i3pqv")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1474691077]
+texture = ExtResource("1_4flbx")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=525995447]
+position = Vector2(55, -35)
+scale = Vector2(0.5, 0.5)
